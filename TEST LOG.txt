@@ -1,0 +1,180 @@
+Make a selection:
+(1) Enqueue
+(2) Dequeue
+(3) Peek
+(4) Size
+(5) Print Queue
+(6) Exit
+Select >1
+Enter the element to add: 1
+'1' was added to the queue.
+
+Make a selection:
+(1) Enqueue
+(2) Dequeue
+(3) Peek
+(4) Size
+(5) Print Queue
+(6) Exit
+Select >1
+Enter the element to add: 2
+'2' was added to the queue.
+
+Make a selection:
+(1) Enqueue
+(2) Dequeue
+(3) Peek
+(4) Size
+(5) Print Queue
+(6) Exit
+Select >1
+Enter the element to add: 3
+'3' was added to the queue.
+
+Make a selection:
+(1) Enqueue
+(2) Dequeue
+(3) Peek
+(4) Size
+(5) Print Queue
+(6) Exit
+Select >1
+Enter the element to add: 4
+'4' was added to the queue.
+
+Make a selection:
+(1) Enqueue
+(2) Dequeue
+(3) Peek
+(4) Size
+(5) Print Queue
+(6) Exit
+Select >1
+Enter the element to add: 5
+'5' was added to the queue.
+
+Make a selection:
+(1) Enqueue
+(2) Dequeue
+(3) Peek
+(4) Size
+(5) Print Queue
+(6) Exit
+Select >1
+Enter the element to add: 6
+'6' was added to the queue.
+
+Make a selection:
+(1) Enqueue
+(2) Dequeue
+(3) Peek
+(4) Size
+(5) Print Queue
+(6) Exit
+Select >1
+The queue is full. Try again after emptying it.
+
+Make a selection:
+(1) Enqueue
+(2) Dequeue
+(3) Peek
+(4) Size
+(5) Print Queue
+(6) Exit
+Select >5
+1 
+2 
+3 
+4 
+5 
+6 
+
+Make a selection:
+(1) Enqueue
+(2) Dequeue
+(3) Peek
+(4) Size
+(5) Print Queue
+(6) Exit
+Select >3
+'1' is currently at the front of the queue.
+Make a selection:
+(1) Enqueue
+(2) Dequeue
+(3) Peek
+(4) Size
+(5) Print Queue
+(6) Exit
+Select >2
+Dequeued element '1'.
+
+Make a selection:
+(1) Enqueue
+(2) Dequeue
+(3) Peek
+(4) Size
+(5) Print Queue
+(6) Exit
+Select >2
+Dequeued element '2'.
+
+Make a selection:
+(1) Enqueue
+(2) Dequeue
+(3) Peek
+(4) Size
+(5) Print Queue
+(6) Exit
+Select >2
+Dequeued element '3'.
+
+Make a selection:
+(1) Enqueue
+(2) Dequeue
+(3) Peek
+(4) Size
+(5) Print Queue
+(6) Exit
+Select >2
+Dequeued element '4'.
+
+Make a selection:
+(1) Enqueue
+(2) Dequeue
+(3) Peek
+(4) Size
+(5) Print Queue
+(6) Exit
+Select >2
+Dequeued element '5'.
+
+Make a selection:
+(1) Enqueue
+(2) Dequeue
+(3) Peek
+(4) Size
+(5) Print Queue
+(6) Exit
+Select >2
+Dequeued element '6'.
+
+Make a selection:
+(1) Enqueue
+(2) Dequeue
+(3) Peek
+(4) Size
+(5) Print Queue
+(6) Exit
+Select >2
+There are no elements to dequeue, as the queue is empty.
+
+Make a selection:
+(1) Enqueue
+(2) Dequeue
+(3) Peek
+(4) Size
+(5) Print Queue
+(6) Exit
+Select >6
+
+Exiting program...% 

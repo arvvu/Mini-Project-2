@@ -69,7 +69,7 @@ int main() {
                 break;
             }
             default: {
-
+                cout << "Invalid selection! Please try again." << endl;
             }
         }
         cout << endl;
